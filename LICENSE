@@ -1,0 +1,20 @@
+Copyright (c) 2026 Arctide
+
+The content of this repository is a public companion to ARC-01, a
+commercial product distributed under the Arctide single-seat license.
+The wrapper code in `runtime/` is MIT-licensed for the sole purpose of
+letting buyers reference it from their own CI workflows.
+
+The ARC-01 routine definitions and TypeScript reference implementation
+are not in this repository; they ship in the product download purchased
+via https://arctide.dev/products/arc-01.
+
+MIT License (wrapper code only)
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of the wrapper source files in `runtime/` to use, copy, modify, and
+merge them for the purpose of invoking ARC-01 routines from within CI
+workflows. Redistribution of the ARC-01 routine definitions themselves
+is prohibited.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
